@@ -1,4 +1,4 @@
-<h1 align="center">💸 Wallet - Expense Tracker with React Native & Express 🚀</h1>
+<h1 align="center">💸Wallet - Expense Tracker with React Native & Express 🚀</h1>
 
 
 ## 🎯 What You'll Build
